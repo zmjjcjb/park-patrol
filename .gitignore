@@ -1,0 +1,16 @@
+# 编译产物与运行时日志
+build/
+runs/
+.logs/
+
+# 含本机绝对路径的生成文件（运行 world_gen.py / run_sim.py 可自动重建）
+assets/park.world
+
+# 大体积渲染序列帧与视频（保留核心预览截图）
+media/hero_frames/
+media/verify_frame_33s.png
+*.mp4
+
+# Python 缓存
+__pycache__/
+*.py[cod]
